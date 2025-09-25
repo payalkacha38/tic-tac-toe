@@ -20,7 +20,7 @@ It supports **two modes**:
 ## 🛠️ How to Run  
 1. **Clone or download** this repository.  
    ```bash
-   git clone https://github.com/your-username/tic-tac-toe.git
+   git clone https://github.com/payalkacha38/tic-tac-toe.git
 Open the index.html file in your browser.
 
 Choose your mode and start playing! 🎮
@@ -39,3 +39,4 @@ Choose your mode and start playing! 🎮
 
 📜 License
 This project is open-source and free to use for learning and practice.
+
